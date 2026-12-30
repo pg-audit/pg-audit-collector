@@ -4,9 +4,9 @@
 
 Reads system catalogs only. No user data. No modifications. Outputs a JSON file ready for analysis.
 
-**Get a free assessment:** [pg-audit.github.io](https://pg-audit.github.io) — upload the JSON, receive the 3 most critical problems within 24 hours.
+**Get a free assessment:** [pg-audit.ru](https://pg-audit.ru) — upload the JSON, receive the 3 most critical problems within 24 hours.
 
-Full report with ready-to-execute SQL fixes and priority plan: **30,000 ₽**.
+Full report with ready-to-execute SQL fixes and priority plan: **4,900 ₽**.
 
 ## Why?
 
@@ -58,7 +58,7 @@ A file like `audit_data_20260712_153000.json` appears in the current directory.
 
 **4. Get your report:**
 
-Upload the JSON file at [pg-audit.github.io](https://pg-audit.github.io) — you'll receive the 3 most critical problems for free.
+Upload the JSON file at [pg-audit.ru](https://pg-audit.ru) — you'll receive the 3 most critical problems for free.
 
 ## All Options
 
@@ -130,4 +130,4 @@ MIT
 
 ---
 
-**PG Audit Service** — [pg-audit.github.io](https://pg-audit.github.io) · [pg.audit.service@proton.me](mailto:pg.audit.service@proton.me)
+**PG Audit Service** — [pg-audit.ru](https://pg-audit.ru) · [pg.audit.service@proton.me](mailto:pg.audit.service@proton.me)
